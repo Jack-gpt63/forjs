@@ -81,3 +81,12 @@
 // console.log(`Moedas de R$ 1: ${moedas1}`)
 
 // Exercicio 5
+let distance = Number(prompt("Qual é a distancia a ser percorrida? (em KM)"))
+let consumo = Number(prompt("Qual é o consumo do carro"))
+let price = Number(prompt("Qual é o preço da gasolina?"))
+
+let idavolta = (distance * 2 / consumo) * price
+let custo = price / consumo
+
+console.log(idavolta)
+console.log(custo)
